@@ -1,39 +1,51 @@
-name: Update Profile README
+<p>
+  <a href="https://gogultamilselvan.in">
+    <picture>
+      <source media="(prefers-color-scheme: dark)"
+        srcset="https://www.gitskins.com/api/section/skin-hero?username=gogul-tamilselvan&skin=blueprint-cad&mode=dark">
+      <img
+        src="https://www.gitskins.com/api/section/skin-hero?username=gogul-tamilselvan&skin=blueprint-cad&mode=light"
+        alt="Gogul Tamilselvan"
+        width="100%">
+    </picture>
+  </a>
+</p>
 
-on:
-  schedule:
-    - cron: "0 */6 * * *"
-  workflow_dispatch:
+<p align="center">
+  <b>Building <a href="https://epiqudigitalsolutions.com/">Epiqu</a></b>
+</p>
 
-permissions:
-  contents: write
+<p align="center">
+  <a href="https://gogultamilselvan.in">Portfolio</a>
+  &nbsp; • &nbsp;
+  <a href="https://epiqudigitalsolutions.com/">Epiqu</a>
+  &nbsp; • &nbsp;
+  <a href="https://github.com/gogul-tamilselvan?tab=repositories">Repositories</a>
+</p>
 
-jobs:
-  update-readme:
-    runs-on: ubuntu-latest
+<h2>Public Repositories</h2>
 
-    steps:
-      - name: Checkout repository
-        uses: actions/checkout@v4
+<!-- REPOS:START -->
+<!-- REPOS:END -->
 
-      - name: Setup Python
-        uses: actions/setup-python@v5
-        with:
-          python-version: "3.12"
+<p>
+  <picture>
+    <source media="(prefers-color-scheme: dark)"
+      srcset="https://www.gitskins.com/api/section/skin-head?username=gogul-tamilselvan&skin=blueprint-cad&n=2&mode=dark">
+    <img
+      src="https://www.gitskins.com/api/section/skin-head?username=gogul-tamilselvan&skin=blueprint-cad&n=2&mode=light"
+      alt="Contribution Activity"
+      width="100%">
+  </picture>
+</p>
 
-      - name: Update public repositories
-        env:
-          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
-        run: python scripts/update-readme.py
-
-      - name: Commit changes
-        run: |
-          git config user.name "github-actions[bot]"
-          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-
-          git add README.md
-
-          if ! git diff --cached --quiet; then
-            git commit -m "Update public repositories"
-            git push
-          fi
+<p>
+  <picture>
+    <source media="(prefers-color-scheme: dark)"
+      srcset="https://www.gitskins.com/api/section/skin-activity?username=gogul-tamilselvan&skin=blueprint-cad&mode=dark">
+    <img
+      src="https://www.gitskins.com/api/section/skin-activity?username=gogul-tamilselvan&skin=blueprint-cad&mode=light"
+      alt="Contribution Activity"
+      width="100%">
+  </picture>
+</p>
